@@ -1,4 +1,3 @@
-# Script Workflow
 This section outlines the key tasks performed by the script in the order they are executed. Each task is explained below, with relevant details on the processing steps.
 
 * [Folder Navigation and Setup](https://github.com/DavidBrynnHouse/AGN_XMM/wiki/_new#folder-navigation-and-setup)
