@@ -1,4 +1,3 @@
-## Folder Navigation and Setup
 
 The script begins by setting the working directory where your observation folders are located and the SAS calibration file path. It loops through each observation folder, checking for the presence of necessary files (e.g., attitude files, calibration files) before proceeding with further analysis.
 
