@@ -4,4 +4,4 @@ The exposure maps are created using the `eexpmap` command. This step generates e
 
 * MOS1 Exposure Map: `MOS1_expmap.ds`
 * MOS2 Exposure Map: `MOS2_expmap.ds`
-* PN Exposure Map: `PN_expmap.ds
+* PN Exposure Map: `PN_expmap.ds`
