@@ -7,8 +7,8 @@ The purpose of this page is to walk you through the combined functionality of fo
 
 ## Table of Contents
 
-*     [Overview](https://github.com/DavidBrynnHouse/AGN_XMM/wiki/_new#overview)
-*     [Requirements](https://github.com/DavidBrynnHouse/AGN_XMM/wiki/_new#requirements)
+*     [Overview](https://github.com/DavidBrynnHouse/AGN_XMM/wiki/overview)
+*     [Requirements](https://github.com/DavidBrynnHouse/AGN_XMM/wiki/requirements)
 *     [Script Workflow](https://github.com/DavidBrynnHouse/AGN_XMM/wiki/_new#script-workflow)
     *     [Folder Navigation and Setup](https://github.com/DavidBrynnHouse/AGN_XMM/wiki/_new#folder-navigation-and-setup)
     *     [Image Creation](https://github.com/DavidBrynnHouse/AGN_XMM/wiki/_new#image-creation)
