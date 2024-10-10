@@ -1,4 +1,3 @@
-## Image Creation
 
 Using evselect, the script creates full-field images for three detectors:
 
