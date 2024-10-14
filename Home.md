@@ -1,6 +1,6 @@
 # XMM-Newton Data Processing Wiki
 
-Welcome to the XMM-Newton Data Processing Wiki! This wiki provides detailed instructions and guidelines on how to process X-ray observation data from XMM-Newton using a comprehensive Zsh script. The script automates various data processing tasks including image creation, exposure map generation, source detection, background estimation, and sensitivity map production.
+Welcome to the XMM-Newton Data Processing Wiki! This wiki provides detailed instructions and guidelines on how to process X-ray observation data from XMM-Newton using a comprehensivh script. The script automates various data processing tasks including image creation, exposure map generation, source detection, background estimation, and sensitivity map production.
 
 The purpose of this page is to walk you through the combined functionality of four distinct scripts that manage the data pipeline, ensuring smooth and efficient processing of multiple observation datasets.
 
